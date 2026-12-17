@@ -200,6 +200,39 @@ export default function HomePage({ onSelectProduct, onAddToCart, onStartQuiz }) 
         </div>
       </section>
 
+      {/* ── Demo Video Section ── */}
+      <section className="demo-video-section" aria-label="See Zuri Glow in action">
+        <div className="container">
+          <div className="demo-video-inner">
+            <div className="demo-video-copy">
+              <span className="section-kicker">
+                <Sparkles size={13} style={{ verticalAlign: 'middle', marginRight: 5 }} />
+                See it in action
+              </span>
+              <h2 className="section-title">Watch the glow happen</h2>
+              <p style={{ color: 'var(--muted-text)', fontSize: '0.97rem', lineHeight: 1.6 }}>
+                From raw shea butter to silky scrubs — a quick look at the Zuri Glow range and
+                how it feels on your skin.
+              </p>
+            </div>
+
+            <div className="demo-video-frame">
+              <video
+                src="zurig-demo.mp4"
+                controls
+                playsInline
+                preload="metadata"
+                aria-label="Zuri Glow demo video"
+              />
+              <div className="demo-video-badge">
+                <span className="eyebrow-dot" />
+                Zuri Glow — real results
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="trust-strip-section" aria-label="Store promises">
         <div className="container">
           <div className="trust-strip">
